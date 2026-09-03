@@ -1,0 +1,13 @@
+services: 1, only mysql is listed
+
+container name: my-mysql 
+
+volume name: db_date:
+
+interal containter port: 3306
+
+external port: 3307
+
+image: mysql:latest
+
+makes a mysql envirnment with container
